@@ -37,61 +37,164 @@ h1, h2, h3, h4, h5, h6, p, span, a, strong, blockquote, i, b, u, em, mark, del, 
   text-decoration: none;
   color: inherit;
   overflow-wrap: break-word;
-  text-wrap: pretty;
 }
 body {
   min-height: 100vh;
   color: inherit;
   line-height: 1.5em;
+
+}
+
+a{
+  font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+  font-size: 1.3em;
+  letter-spacing: .1em;
+}
+h2{
+  
+  font-size: 2.5em;
+  
+  letter-spacing: .1;
+}
+h3{
+  font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  font-size: 1.8em;
+  font-style:italic;
+  letter-spacing: .1em;
+}
+button{
+  font-size: 1.2em;
+  font-weight: 500;
+  border-radius: 12px; 
+  border:rgb(138, 138, 138) solid 1px;
 }
 
 .Cabecera{
   width: 100%;
-  min-height: auto;
-  background-color: aquamarine;
+  min-height:9vh;
+  background-color: white;
+  padding: 24px 0 0 0;
+  margin: 0 0 10px 0;
 
-  .Navegacion{
-  width: inherit;
-  min-height: 6vh;
-  background-color: red;
   display: flex;
   flex-flow: row nowrap;
   justify-content: space-around;
   align-items: center;
-  
-  .Navegacion-icono{
-    width: fit-content;
-    min-height: inherit;
-    align-content: center;
-    background-color: green;
-    justify-content: center;
-    align-items: center;
 
+ .Icono{
+    width: fit-content;
+    min-height: 42px;
+    align-content: center;
+    
+    
   }
-  .Navegacion-menu{
-    width:45%;
+
+  .Navegacion{
+    width: auto;
     min-height: inherit;
-    background-color: green;
+  
+
+  .Navegacion-menu{
+    width: auto;
+    min-height: inherit;
+    
     display: flex;
     flex-flow: row nowrap;
     justify-content: space-around;
     align-items: center;    
 
+
     .Navegacion-menu-li{
-      width: fit-content;
+      
+      min-width: 120px;
       min-height: inherit;
       align-content: center;
-      background-color: lightblue;
-
-      margin: 0 10px 0;  
+      text-align: center;
+           
     }
+    .Navegacion-menu-li :hover{
+      display: block;
+      align-content: center;
+      min-height: inherit;
+      color: rgb(113, 78, 134);
+      font-weight: 700;
+      text-shadow: 1em 1em 8em black, ;
+    }
+    
   }
-     .Navegacion-button{
-      width: 100px;
-      min-height: 30px;
-      background-color: yellow;
-      padding: 10px 0;
+} 
+  .BotonAcceso{
+      width: fit-content;
+      min-height: 42px;
+      background-color: #7ae0e7;
+      padding: 0 30px;
+      
+      
+    }
+}
+
+.Contenedora1{
+  position: relative;
+
+  .Imagen-fondo{
+  width: 100%;
+  scale: 90%;
+  min-height: 100vh;
+  background-image: url(./imagenes/estiramiento-mujer.webp);
+  background-position: top center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-attachment: fixed;
+  box-shadow: 8px 8px black;
+
+  display: flex;
+  flex-flow: column nowrap;
+  justify-content: start;
+  align-items: center;
+  }
+
+  
+  .Textoizq{
+    width:50%;
+    min-height: 78vh;
+    
+    position: absolute;
+    top: 8%;
+    left: 10%;
+    z-index: 1;
+    color:aliceblue;
+
+    display: flex;
+    flex-flow: column nowrap;
+    justify-content: space-around;
+    align-items: start;
+
+    .Textoizq-h2{
+      font-family:fantasy;
+      
+    }
+    .Textoizq-h3{
+
+    }
+    .Contenedora1-1{
+      display: flex;
+      flex-flow: column nowrap;
+      justify-content: start;
+      align-items: start;
+
+      .Contenedora1-1-button{
+        width: fit-content;
+        height: 42px;
+        margin: 0 0 10px 0;
+        padding: 0 20px;
+        background-color: greenyellow;
+
+      }
+
+
     }
 
-}
+  }
+
+
 }
