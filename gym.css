@@ -42,13 +42,25 @@ body {
   min-height: 100vh;
   color: inherit;
   line-height: 1.5em;
-
+    
 }
-
+main{
+  padding: 0 10vw;
+}
 a{
   font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
-  font-size: 1.3em;
+  font-size: 1.4em;
   letter-spacing: .1em;
+}
+h1{
+  font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  font-size: 1.8em;
+}
+span{
+  display:inline-block;
+  color: rgb(40, 192, 47);
+  font-style: italic;
+  font-size: 1.1em;
 }
 h2{
   
@@ -58,9 +70,26 @@ h2{
 }
 h3{
   font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
-  font-size: 1.8em;
+  font-size: 2em;
   font-style:italic;
   letter-spacing: .1em;
+  margin: 50px 0 100px 0;
+}
+h4{
+font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+font-size: 1.6em;
+letter-spacing: .1em;
+margin: 50px 0 50px 0;
+}
+h5{
+  font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  font-size: 1.1em;
+  letter-spacing: .1em;
+
+}
+p{
+
+  letter-spacing: .1em
 }
 button{
   font-size: 1.2em;
@@ -73,8 +102,8 @@ button{
   width: 100%;
   min-height:9vh;
   background-color: white;
-  padding: 24px 0 0 0;
-  margin: 0 0 10px 0;
+  padding: 25px 0 0 0;
+  margin: 0 0 8px 0;
 
   display: flex;
   flex-flow: row nowrap;
@@ -106,7 +135,7 @@ button{
 
     .Navegacion-menu-li{
       
-      min-width: 120px;
+      min-width: 125px;
       min-height: inherit;
       align-content: center;
       text-align: center;
@@ -133,12 +162,12 @@ button{
     }
 }
 
-.Contenedora1{
+.Contenedora0{
   position: relative;
 
   .Imagen-fondo{
   width: 100%;
-  scale: 90%;
+  scale:85%;
   min-height: 100vh;
   background-image: url(./imagenes/estiramiento-mujer.webp);
   background-position: top center;
@@ -160,7 +189,7 @@ button{
     
     position: absolute;
     top: 8%;
-    left: 10%;
+    left: 12%;
     z-index: 1;
     color:aliceblue;
 
@@ -176,13 +205,13 @@ button{
     .Textoizq-h3{
 
     }
-    .Contenedora1-1{
+    .Contenedora0-1{
       display: flex;
       flex-flow: column nowrap;
       justify-content: start;
       align-items: start;
 
-      .Contenedora1-1-button{
+      .Contenedora0-1-button{
         width: fit-content;
         height: 42px;
         margin: 0 0 10px 0;
@@ -197,4 +226,244 @@ button{
   }
 
 
+}
+
+.Contenedora1{
+  margin: 40px 0;
+  display: flex;
+  flex-flow: column nowrap;
+  justify-content: start;
+  align-items: center;
+ 
+
+  .Slider{
+    width: 90%;
+    min-height: 300px;
+    overflow: hidden;
+    background-color: #7ae0e7;
+    position: relative;
+
+      
+    .Slider-movil{
+      display: grid;
+      grid-template-columns: repeat(7, 1fr);
+      position: absolute;
+      animation: mover 2s ease-in-out infinite alternate;
+
+      
+
+      } 
+      @keyframes mover{
+        from{
+          transform: translateX(0px);
+        }
+        to{
+          transform: translateX(100px);
+        }
+        
+      .Slider-movil-item{
+        width: 300px;
+        height: auto;
+        object-fit: cover;
+              
+        
+        .Slider-movil-item-img{
+          
+
+        }
+
+
+      }
+    }
+      
+  }
+}
+.Contenedora2{
+
+  .Contenedora2-1{
+
+    .Contenedora2-1-bloque1{
+      width: 300px;
+      min-height: 200px;
+      
+      border: black solid 2px ;
+      border-radius: 5px;
+
+      .Contenedora2-1-bloque1-cabecera{
+        display: flex;
+        flex-flow: row nowrap;
+        justify-content: space-between;
+
+        .Contenedora2-1-bloque1-cabecera-h5{
+          padding: 0 0 0 10px;
+          font-size: large;
+        }
+        .Contenedora2-1-bloque1-cabecera-estrellas{
+          display: flex;
+          flex-flow: row nowrap;
+          
+           .Contenedora2-1-bloque1-cabecera-estrellas-li{ 
+        }
+      }
+    }
+  }
+  .Contenedora2-1-bloque1-comentario{
+        padding: 0 0 0 10px;
+  } 
+}
+
+.Contenedora2-1{
+
+  display: flex;
+  flex-flow: row nowrap;
+  justify-content: space-around;
+    .Contenedora2-1-bloque2{
+      width: 300px;
+      min-height: 200px;
+      
+      border: black solid 2px ;
+      border-radius: 5px;
+
+      .Contenedora2-1-bloque2-cabecera{
+        display: flex;
+        flex-flow: row nowrap;
+        justify-content: space-between;
+
+        .Contenedora2-1-bloque2-cabecera-h5{
+          padding: 0 0 0 10px;
+          font-size: large;
+        }
+        .Contenedora2-1-bloque1-cabecera-estrellas{
+          display: flex;
+          flex-flow: row nowrap;
+          
+           .Contenedora2-1-bloque1-cabecera-estrellas-li{ 
+        }
+      }
+    }
+  }
+  .Contenedora2-1-bloque2-comentario{
+        padding: 0 0 0 10px;
+  } 
+}
+
+.Contenedora2-1{
+
+    .Contenedora2-1-bloque3{
+      width: 300px;
+      min-height: 200px;
+      
+      border: black solid 2px ;
+      border-radius: 5px;
+
+      .Contenedora2-1-bloque3-cabecera{
+        display: flex;
+        flex-flow: row nowrap;
+        justify-content: space-between;
+
+        .Contenedora2-1-blque3-cabecera-h5{
+          padding: 0 0 0 10px;
+          font-size: large;
+        }
+        .Contenedora2-1-bloque3-cabecera-estrellas{
+          display: flex;
+          flex-flow: row nowrap;
+          
+           .Contenedora2-1-bloque3-cabecera-estrellas-li{ 
+        }
+      }
+    }
+  }
+  .Contenedora2-1-bloque3-comentario{
+        padding: 0 0 0 10px;
+  } 
+}
+
+.Contenedora2-1{
+
+    .Contenedora2-1-bloque4{
+      width: 300px;
+      min-height: 200px;
+      
+      border: black solid 2px ;
+      border-radius: 5px;
+
+      .Contenedora2-1-bloque4-cabecera{
+        display: flex;
+        flex-flow: row nowrap;
+        justify-content: space-between;
+
+        .Contenedora2-1-bloque4-cabecera-h5{
+          padding: 0 0 0 10px;
+          font-size: large;
+        }
+        .Contenedora2-1-bloque4-cabecera-estrellas{
+          display: flex;
+          flex-flow: row nowrap;
+          
+           .Contenedora2-1-bloque4-cabecera-estrellas-li{ 
+        }
+      }
+    }
+  }
+  .Contenedora2-1-bloque4-comentario{
+        padding: 0 0 0 10px;
+  } 
+}
+
+}
+
+.Planes{
+  margin: 80px 0 20px 0;
+}
+
+.Contenedora3{
+  display: flex;
+  flex-flow: row wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 50px;
+
+    .Contenedora3-bloque{
+      width: 340px;
+      min-height: 370px;
+      
+      border:greenyellow solid 2px ;
+      border-radius: 5px;
+
+      display: flex;
+      flex-flow: column nowrap;
+      justify-content: space-around;
+      align-items: center;
+
+      .Contenedora3-bloque{
+
+      
+      .Contenedora3-bloque-h5{
+          
+        text-align: center;
+        
+      }
+      .Contenedora3-bloque-p{
+        
+        text-align: center;
+      }
+
+      .Contenedora3-bloque-ul{
+        display: flex;
+        flex-flow: row nowrap;
+        justify-content: center;
+        align-items: center;
+      }
+        }       
+      .Contenedora3-bloque-boton{ 
+        width: 200px;
+      }
+  }
+}
+.Contenedora4{
+
+  .Contenedora4-bloque{
+    
+  }
 }
