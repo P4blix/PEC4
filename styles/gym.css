@@ -31,41 +31,21 @@ li {
 ol {
   counter-reset: revert;
 }
-h1, h2, h3, h4, h5, h6, p, span, a, strong, blockquote, i, b, u, em, mark, del, pre, code {
-  font: inherit;
-  line-height: 1em;
-  text-decoration: none;
-  color: inherit;
-  overflow-wrap: break-word;
-}
+
+
 body {
-  min-height: 100vh;
-  color: inherit;
-  line-height: 1.5em;
-    
+  line-height: 1.5em;  
 }
 main{
   padding: 0 10vw;
 }
-a{
-  font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
-  font-size: 1.4em;
-  letter-spacing: .1em;
-}
 h1{
   font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  line-height: 1em;
   font-size: 1.8em;
 }
-span{
-  display:inline-block;
-  color: rgb(40, 192, 47);
-  font-style: italic;
-  font-size: 1.1em;
-}
 h2{
-  
   font-size: 2.5em;
-  
   letter-spacing: .1;
 }
 h3{
@@ -76,72 +56,103 @@ h3{
   margin: 50px 0 100px 0;
 }
 h4{
-font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
-font-size: 1.6em;
-letter-spacing: .1em;
-margin: 50px 0 50px 0;
+  font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  font-size: 1.6em;
+  letter-spacing: .1em;
+  margin: 50px 0 50px 0;
 }
 h5{
   font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
   font-size: 1.1em;
   letter-spacing: .1em;
-
+}
+header{
+  background: linear-gradient(rgb(226, 228, 231) 35% );
+  border-radius: 5px;
+  isolation: isolate;
+  position:fixed;
+  z-index: 9;
 }
 p{
-
+  font: inherit;
+  line-height: 1em;
   letter-spacing: .1em
 }
+span{
+  display:inline-block;
+  color: rgb(40, 192, 47);
+  font-style: italic;
+  font-size: 1.1em;
+}
+a{
+  font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+  font-size: 1.1em;
+  font-weight: 200;
+}
 button{
-  font-size: 1.2em;
-  font-weight: 500;
+  font-size: 1.1em;
+  font-weight: 400;
   border-radius: 12px; 
-  border:rgb(138, 138, 138) solid 1px;
+  border:rgb(105, 189, 9) solid .5px;
+  
 }
 
-.Cabecera{
+.header{
   width: 100%;
   min-height:9vh;
   background-color: white;
-  padding: 25px 0 0 0;
-  margin: 0 0 8px 0;
+  padding: 14px 0 12px 0;
+  margin: 0px 0 8px 8px;
 
   display: flex;
   flex-flow: row nowrap;
   justify-content: space-around;
   align-items: center;
 
- .Icono{
+  .header__menu{
+    display: none;
+
+    @media (max-width: 900px){
+      display: block;
+    }
+  }
+  .header__logo{
     width: fit-content;
-    min-height: 42px;
+    min-height: 42px; 
     align-content: center;
     
-    
   }
-
-  .Navegacion{
+ 
+  .header__nav{
     width: auto;
     min-height: inherit;
-  
 
-  .Navegacion-menu{
+    @media (max-width: 900px){
+      display: none;
+      transition: all .5s ease-in-out;    
+    }
+
+  .header__nav__ul{
     width: auto;
     min-height: inherit;
     
     display: flex;
     flex-flow: row nowrap;
     justify-content: space-around;
-    align-items: center;    
+    align-items: center;   
+    gap: 46px;
 
-
-    .Navegacion-menu-li{
-      
-      min-width: 125px;
+    .header__nav__ul__enlaces{
+      width: fit-content;
       min-height: inherit;
       align-content: center;
       text-align: center;
-           
+      font-size: 1.3em;
+
+      
+
     }
-    .Navegacion-menu-li :hover{
+    .header__nav__ul__enlaces :hover{
       display: block;
       align-content: center;
       min-height: inherit;
@@ -152,14 +163,19 @@ button{
     
   }
 } 
-  .BotonAcceso{
+  .header__BotonAcceso{
       width: fit-content;
-      min-height: 42px;
-      background-color: #7ae0e7;
-      padding: 0 30px;
-      
-      
+      min-height: 40px;
+      background-color:  #54f597;
+      background: linear-gradient(30deg, #62eb74 65%, #d0fe7b);
+      padding: 0 26px;
+      cursor: pointer;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+      transition: box-shadow 0.3s;
     }
+  .header__BotonAcceso:hover{
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.4);
+  }
 }
 
 .Contenedora0{

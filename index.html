@@ -1,33 +1,37 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>VirtualGYM</title>
-    <link rel="stylesheet" href="gym.css">
+    <link rel="stylesheet" href="styles/gym.css">
+    <script src="main.js" defer></script>
 </head>
 
 <body>
-<header class="Cabecera">
+<header class="header">
+    <div class="header__menu">
+        <img src="./imagenes/iconos/menu.svg" style="width: 2.5em;">
+    </div>
+    <h1 class="header__logo"><a href="/index.html">Virtual<span class="verde">GYM</span></a></h1> 
     
-    <h1 class="Icono"><a href="/index.html"></a>Virtual<span class="verde">GYM</span></h1> 
-    <nav class="Navegacion">
-        <ul class="Navegacion-menu">
-            <li class="Navegacion-menu-li">
-                <a href="#">Inicio</a>
+    <nav class="header__nav">
+        <ul class="header__nav__ul">
+            <li class="header__nav__ul__enlaces">
+                <a href="#Inicio">Inicio</a>
             </li> 
-            <li class="Navegacion-menu-li">
-                <a href="#">Planes</a>
+            <li class="header__nav__ul__enlaces">
+                <a href="#Planes">Planes</a>
             </li>
-            <li class="Navegacion-menu-li">
-                <a href="#">Entrenamientos</a>
+            <li class="header__nav__ul__enlaces">
+                <a href="#Entrenamientos">Entrenamientos</a>
             </li>
-            <li class="Navegacion-menu-li">
-                <a class="Navegacion-menu-li-a" href="#">Tarifas</a>
+            <li class="header__nav__ul__enlaces">
+                <a href="#Tarifas">Tarifas</a>
             </li>
         </ul>
     </nav>
-    <button class="BotonAcceso">Entrar</button>
+    <button class="header__BotonAcceso">Entrar</button>
 </header>
 
     <div class="Contenedora0">
